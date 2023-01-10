@@ -1,6 +1,6 @@
 ## Camera onderzoek Threejs
 
-### Methode:(
+### Methode:
 [Choose fitting technology](https://ictresearchmethods.nl/Choose_fitting_technology)
 
 ### Onderzoek:
