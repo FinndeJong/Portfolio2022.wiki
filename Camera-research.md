@@ -71,5 +71,5 @@ Na de criteria kan je al meteen zien dat OrthographicCamera het niet word, ook i
 
 ### Bronnen:
 - https://threejs.org
-- https://discourse.threejs.org/t/what-is-the-difference-between-camera-and-cubecamera/18790/3
+- https://discourse.threejs.org/t/what-is-the-difference-between-camera-and-cubecamera/18790/3  
 & alle bronnen die hiervoor gelinked zijn
