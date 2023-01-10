@@ -4,7 +4,6 @@
 [Choose fitting technology](https://ictresearchmethods.nl/Choose_fitting_technology)
 
 ### Onderzoek:
-
 #### Available product analysis
 Als we praten over de verschillende camera soorten in threejs. Dan hoeven we niet verder te kijken dan de [officiele documentatie](https://threejs.org/docs/). Hierin kan je het kopje camera opzoeken en je vind alle opties.
 
@@ -31,7 +30,7 @@ Voor meer informatie zie:
 Nu komen we bij de interessante camera's. De PersepectiveCamera is een camera die het dicht bij hoe wij de wereld zien is. Zoals de naam al aangeeft, het gebruikt perspectief. Dus models dichtbij zijn groter dan models ver weg. Al is de model ver weg objectief groter. Dit is de meest gebruikte camera in onderandere games maar ook vrijwel alles 3D. Voor meer informatie klik [hier](https://www.sciencedirect.com/topics/engineering/perspective-camera).
 
 **OrthographicCamera**  
-OrthographicCamera lijkt op de PerspectiveCamera maar er is een groot verschil. zoals de PerspectiveCamera is dit niet een collectie van camera's. Dit is een camera die een [Orthografisch perspectief](https://en.wikipedia.org/wiki/Orthographic_projection) geeft. Dit is een perspectief dat 3D objecten in 2D laat zien. Een voorbeeld is de figuurtjes in Lego sets. De overview hoe je Lego eruit moet zien.
+OrthographicCamera lijkt op de PerspectiveCamera maar er is een groot verschil. zoals de PerspectiveCamera is dit niet een collectie van camera's. Dit is een camera die een [Orthografisch perspectief](https://en.wikipedia.org/wiki/Orthographic_projection) geeft. Dit is een perspectief dat 3D objecten in 2D laat zien. Een voorbeeld is de figuurtjes in Lego sets. De overview hoe je Lego eruit moet zien. Ook word dit in games gebruikt om de UI neer te zetten zoals HP, Mana etc.
 
 #### Criteria
 Hier ga ik de criteria voor de camera die ik ga gebruiken zijn.
