@@ -38,6 +38,7 @@ Om een goed beeld te krijgen waar ik naar zoek. Moet je nu naar je monitoren/lap
 
 - De camera moet in perspectief staan
 - De camera moet geen onnatuurlijke effecten toevoegen
+- De camera moet een enkele camera zijn.
 
 
 #### Prototypes
@@ -66,7 +67,20 @@ OrthographicCamera:
 
 
 #### Most suitable
-Na de criteria kan je al meteen zien dat OrthographicCamera het niet word, ook is de StereoCamera overbodig uitgebreid. En aangezien reflecterende materials geen onderdeel is van mijn criteria, blijft eigenlijk alleen PerspectiveCamera over. 
+
+|                                        | CubeCamera | StereoCamera | OrthographicCamera | PerspectiveCamera |
+|----------------------------------------|:----------:|--------------|--------------------|-------------------|
+| De camera moet perspectief laten zien  | True       | True         | False              | True              |
+| De camera moet geen bijeffecten hebben | True       | False        | x                  | True              |
+| De camera moet een enkele camera zijn  | False      | x            | x                  | True              |
+
+Criteria één bij CubicCamera is True omdat de [tweede link]( https://sbcode.net/threejs/cubecamera/ ) laat zien dat wanneer het verder weg beweegd. Ook voldoet het aan Criteria twee omdat je het niet hoeft te gebruiken waarvoor het gebruikelijk is. Namelijk reflecterende matieralen. Het voldoet niet aan de derde criteria omdat zoals in de documentatie staat zijn het 6 camera's.
+
+StereoCamera voldoet aan criteria één zoals te zien is bij de [eerste link](https://threejs.org/examples/#webgl_effects_anaglyph) te zien is. Het voldoet niet aan de tweede omdat het zoals te zien is linke 3 en 4 dat het eigenlijk twee camera's zijn waarmee je een effecdt kan geven waarbij elke camera twee verschillende dingen kan zien tegelijk.
+
+Orthographic camera voldoet niet aan de eerste criteria omdat het een Camera is die een Orthografisch zicht geeft.
+
+Perspective voldoet aan de eerste criteria. Dit staat letterlijk in de naam. Ook voldoet het aan de tweede criteria. Zoals te zien is in bron 1. Als laatste heb je criteria 3 en hier voldoet deze camera ook aan. Zoals te zien is in elke bron.
 
 ### Bronnen:
 - https://threejs.org
