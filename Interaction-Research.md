@@ -17,9 +17,3 @@ Ook heeft ThreeJS zelf hiervoor een [functionaliteit](https://threejs.org/docs/i
 
 Toen vond ik een andere manier van interactiviteit. 
 - https://www.youtube.com/watch?v=ZBGX9C74WFE&ab_channel=FullstackAcademy  
-
-
-### Methode:
-
-### Onderzoek:
-####
